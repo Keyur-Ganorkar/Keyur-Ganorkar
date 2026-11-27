@@ -44,12 +44,6 @@
   <img src="https://your_badge_image_link_here" width="100px">
   <img src="https://your_badge_image_link_here" width="100px">
 </p>-->
-
----
-
-## 🏅 **Top Contributed Repositories**
-![GitHub Repo Stats](https://github-contributor-stats.vercel.app/api?username=Keyur-Ganorkar&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
 ---
 
 ## ✍️ **Inspirational Dev Quote**
