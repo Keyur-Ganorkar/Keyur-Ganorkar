@@ -34,13 +34,6 @@
 
 ---
 
-## 🏆 **GitHub Trophies**
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Keyur-Ganorkar&theme=discord&no-frame=false&margin-w=6" width="85%" />
-</div>
-
----
-
 ## 🏆 **LeetCode Achievements**
 ##### 🔥 Current Streak & Problem Stats
 [![LeetCode Streak](https://leetcard.jacoblin.cool/Keyur_G?theme=dark&ext=heatmap&border=0)](https://leetcode.com/Keyur_G/)
