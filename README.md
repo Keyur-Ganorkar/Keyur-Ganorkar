@@ -1,39 +1,31 @@
-# Hi, I'm Keyur Ganorkar 👋
+# 👋 Hi, I'm Keyur Ganorkar
 
-### Computer Science Graduate | PGCP-AI Trainee | AI/ML | Data Analytics
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Computer+Science+Graduate;PGCP-AI+Trainee+at+C-DAC;Exploring+Artificial+Intelligence;Machine+Learning+%7C+Data+Analytics)
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Keyur-Ganorkar](https://github.com/Keyur-Ganorkar)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Keyur--Ganorkar-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Keyur--Ganorkar-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/keyur-ganorkar-5709ba255](https://linkedin.com/in/keyur-ganorkar-5709ba255)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:keyurganorkar\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Keyur-Ganorkar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/keyur-ganorkar-5709ba255)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:keyurganorkar@gmail.com)
 
 ---
 
-## 👨‍💻 About Me
+## 🧑‍💻 About Me
 
 I'm a Computer Science graduate currently pursuing the **Post Graduate Certificate Programme in Artificial Intelligence (PGCP-AI) at C-DAC, Kharghar**.
 
-My technical interests include Artificial Intelligence, Machine Learning, Data Analytics and Cybersecurity. I enjoy working with data, exploring algorithms, understanding technical problems and developing practical solutions.
+I enjoy exploring data, understanding algorithms, solving technical problems and developing practical solutions. My interests include Artificial Intelligence, Machine Learning, Data Analytics and Cybersecurity.
 
-- 🎓 B.Tech in Computer Science Engineering (CGPA: 8.47/10).
-- 🤖 Currently pursuing PGCP-AI at C-DAC, Kharghar.
-- 📊 Exploring Machine Learning, Data Analysis and Data Visualization.
-- 🐍 Working with Python, data preprocessing and exploratory data analysis.
-- 🔐 CompTIA Security+ certified, with foundational knowledge of Linux and networking.
-- 🌐 Academic project experience in IoT and connected systems.
+- 🎓 B.Tech in Computer Science Engineering — **CGPA: 8.47/10**
+- 🤖 Currently pursuing **PGCP-AI at C-DAC, Kharghar**
+- 📊 Interested in Machine Learning, Data Analytics and Data Visualization
+- 🐍 Working with Python, data preprocessing and exploratory data analysis
+- 🔐 CompTIA Security+ certified
+- 🌐 Academic project experience in IoT and connected systems
 
-**My philosophy:** Understand the problem, learn the fundamentals, build practical solutions and improve continuously.
+> Understand the problem. Learn the fundamentals. Build practical solutions. Keep improving.
 
 ---
 
-## 🎯 Current Learning & Interests
+## 🎯 Current Learning Interests
 
 - Artificial Intelligence and Machine Learning
 - Data Analytics and Exploratory Data Analysis
@@ -41,49 +33,37 @@ My technical interests include Artificial Intelligence, Machine Learning, Data A
 - Supervised and Unsupervised Learning
 - Machine Learning Model Training and Evaluation
 - Python Programming and Problem Solving
-- Practical applications of AI
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-### Programming Languages
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,java](https://skillicons.dev/icons?i=python,cpp,java)" alt="Python C++ Java"/>
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### Data Science & Machine Learning
+**Data Science and Machine Learning**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>
-&#x20; \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)" alt="Seaborn"/>
-&#x20; \<img src="[https://img.shields.io/badge/GridSearchCV-Machine_Learning-orange?style=for-the-badge](https://img.shields.io/badge/GridSearchCV-Machine_Learning-orange?style=for-the-badge)" alt="GridSearchCV"/>
-\</p>
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 - Data Cleaning and Preprocessing
 - Exploratory Data Analysis (EDA)
 - Data Analysis and Visualization
 - Feature Engineering
+- Regression, Classification and Clustering
 - Supervised and Unsupervised Learning
-- Regression and Classification
-- Clustering
 - Model Training and Evaluation
+- GridSearchCV
 
-### Machine Learning Algorithms
+**Cybersecurity and Development Tools**
 
-- Logistic Regression
-- Linear Regression
-- K-Nearest Neighbors (KNN)
-- Decision Tree
-- Random Forest
-- K-Means Clustering
-
-### Cybersecurity & Technical Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,aws,git,github](https://skillicons.dev/icons?i=linux,aws,git,github)" alt="Linux AWS Git GitHub"/>
-\</p>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 - Linux (Kali Linux)
 - Log Analysis
@@ -102,10 +82,10 @@ My technical interests include Artificial Intelligence, Machine Learning, Data A
 Analysed 1,470 employee records using Python, Pandas and Seaborn.
 
 - Compared Logistic Regression, KNN, Decision Tree and Random Forest.
-- Applied GridSearchCV to tune Logistic Regression.
-- Achieved 87.76% test accuracy and 0.52 F1-score.
+- Used GridSearchCV to tune Logistic Regression.
+- Achieved **87.76% test accuracy** and **0.52 F1-score**.
 
-**Technologies:** Python, Pandas, Seaborn, Scikit-learn, GridSearchCV.
+`Python` `Pandas` `Seaborn` `Machine Learning` `GridSearchCV`
 
 **2. House Price Prediction**
 
@@ -114,10 +94,9 @@ Developed a machine learning workflow for house price prediction.
 - Performed data preprocessing and exploratory data analysis.
 - Applied feature engineering.
 - Trained and evaluated regression models.
+- Evaluated models using MAE, MSE, RMSE and R².
 
-**Evaluation Metrics:** MAE, MSE, RMSE and R².
-
-**Technologies:** Python, Machine Learning, Regression.
+`Python` `Machine Learning` `Regression`
 
 ### 📊 Data Analytics
 
@@ -128,9 +107,9 @@ Analysed Indian job postings to explore employment trends and patterns.
 - Examined job roles and locations.
 - Analysed experience requirements and work modes.
 - Explored advertised salary patterns.
-- Presented descriptive findings without making unsupported causal claims.
+- Presented descriptive findings.
 
-**Focus:** Data Analysis, Exploratory Data Analysis and Data Interpretation.
+`Data Analysis` `EDA` `Data Interpretation`
 
 ### 🔐 Cybersecurity
 
@@ -142,7 +121,7 @@ Practised security log analysis and system hardening using a CentOS virtual mach
 - Practised SSH key-based authentication.
 - Explored system hardening techniques.
 
-**Technologies:** CentOS, Linux, SSH, Log Analysis.
+`CentOS` `Linux` `SSH` `Log Analysis`
 
 ### 🌐 Internet of Things
 
@@ -152,9 +131,9 @@ Contributed to an IoT-based irrigation solution.
 
 - Worked on connected-device communication approaches.
 - Explored secure communication for IoT devices.
-- Associated with Government of India Design Patent No. 413505-001.
+- Associated with Government of India Design Patent No. **413505-001**.
 
-**Focus:** IoT, Smart Agriculture and Connected Systems.
+`IoT` `Smart Agriculture` `Connected Systems`
 
 **6. Automated Greenhouse Monitoring System**
 
@@ -162,13 +141,13 @@ Worked on a sensor-based greenhouse monitoring solution.
 
 - Worked on sensor-based monitoring.
 - Explored secure data transmission.
-- Project records report a 30% reduction in energy consumption.
+- Project records report a **30% reduction in energy consumption**.
 
-**Focus:** IoT, Sensor-Based Monitoring and Secure Communication.
+`IoT` `Sensors` `Monitoring`
 
 ### 💻 Software Development
 
-**Scholarship Management Automation System**
+**7. Scholarship Management Automation System**
 
 Contributed to a scholarship management solution using an Agile approach.
 
@@ -176,40 +155,17 @@ Contributed to a scholarship management solution using an Agile approach.
 - Included a Java mobile application.
 - Used SQL Server 2014.
 
-**Technologies:** .NET, Java, SQL Server 2014.
+`.NET` `Java` `SQL Server` `Agile`
 
 ---
 
-## 📜 Certifications
 
-- CompTIA Security+ (SY0-701) – February 2026 | Valid through February 2029
-- Cisco Ethical Hacking
-- CCNA: Enterprise Networking, Security and Automation
-- Hack The Box – Linux Fundamentals
-- Hack The Box – Introduction to Networking
-- AWS Academy Cloud Foundations
-- Cisco Cybersecurity Essentials
-- Cisco Networking Fundamentals
-- Programming Essentials in C++ and Python
+## 📊 GitHub Analytics
 
----
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Keyur-Ganorkar&show_icons=true&theme=tokyonight&hide_border=true)
 
-## 🏆 Achievements & Experience
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Keyur-Ganorkar&layout=compact&theme=tokyonight&hide_border=true)
 
-- **Government of India Design Patent:** No. 413505-001 (2024).
-- **Smart India Hackathon:** College-Level Winner.
-- **IEEE Conference:** Participation in research related to irrigation mechanisms.
-- **Deloitte Australia Cyber Job Simulation – Forage:** Analysed web activity logs, identified suspicious activity and completed simulated breach-response tasks.
-- **Kognivera Mentorship Program:** Contributed to a scholarship management automation project using an Agile approach (August–October 2024).
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Keyur-Ganorkar&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Keyur-Ganorkar\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" height="165"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Keyur-Ganorkar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Keyur-Ganorkar\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" height="165"/>
-\</p>
 
 ---
 
@@ -217,9 +173,33 @@ Contributed to a scholarship management solution using an Agile approach.
 
 I practise Data Structures and Algorithms to strengthen my programming fundamentals, analytical thinking and problem-solving skills.
 
-\<p align="center">   \<a href="[https://leetcode.com/Keyur_G/](https://leetcode.com/Keyur_G/)">     \<img src="[https://leetcard.jacoblin.cool/Keyur_G?theme=dark&ext=heatmap&border=0](https://leetcard.jacoblin.cool/Keyur_G?theme=dark\&ext=heatmap\&border=0)" alt="LeetCode Statistics and Activity Heatmap"/>   \</a> \</p>
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Keyur_G?theme=dark&ext=heatmap&border=0)](https://leetcode.com/Keyur_G/)
 
-\<p align="center">   \<a href="[https://leetcode.com/Keyur_G/](https://leetcode.com/Keyur_G/)">     \<img src="[https://img.shields.io/badge/Visit-LeetCode-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/Visit-LeetCode-orange?style=for-the-badge\&logo=leetcode)" alt="LeetCode Profile"/>   \</a> \</p>
+[![LeetCode Profile](https://img.shields.io/badge/Visit_My-LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Keyur_G/)
+
+---
+
+## 📜 Certifications
+
+- **CompTIA Security+ (SY0-701)** — February 2026 | Valid through February 2029
+- Cisco Ethical Hacking
+- CCNA: Enterprise Networking, Security and Automation
+- Hack The Box — Linux Fundamentals
+- Hack The Box — Introduction to Networking
+- AWS Academy Cloud Foundations
+- Cisco Cybersecurity Essentials
+- Cisco Networking Fundamentals
+- Programming Essentials in C++ and Python
+
+---
+
+## 🏆 Achievements and Experience
+
+- 🏅 **Government of India Design Patent:** No. 413505-001 (2024).
+- 🏆 **Smart India Hackathon:** College-Level Winner.
+- 📄 **IEEE Conference:** Participation in research related to irrigation mechanisms.
+- 💻 **Deloitte Australia Cyber Job Simulation — Forage:** Analysed web activity logs, identified suspicious activity and completed simulated breach-response tasks.
+- 🤝 **Kognivera Mentorship Program:** Contributed to a scholarship management automation project using an Agile approach (August–October 2024).
 
 ---
 
@@ -231,21 +211,20 @@ Centre for Development of Advanced Computing (C-DAC), Kharghar
 
 August 2026 – February 2027 | Pursuing
 
-Coursework:
-
+**Coursework:**
 - Fundamentals of AI
 - Practical Machine Learning
 - Data Analytics
 - Mathematics and Statistics for AI
 - Advanced Programming for AI
 
-**B.Tech – Computer Science Engineering**
+**B.Tech — Computer Science Engineering**
 
 Gyan Ganga Institute of Technology and Sciences, Jabalpur
 
-CGPA: 8.47/10
+**CGPA:** 8.47/10
 
-Specialisation: IoT, Cybersecurity and Blockchain Technology.
+**Specialisation:** IoT, Cybersecurity and Blockchain Technology.
 
 ---
 
@@ -253,6 +232,10 @@ Specialisation: IoT, Cybersecurity and Blockchain Technology.
 
 I'm interested in learning, technical collaboration and connecting with people working across AI, Machine Learning, Data Analytics and Software Development.
 
-\<p align="center">   \<a href="[https://linkedin.com/in/keyur-ganorkar-5709ba255](https://linkedin.com/in/keyur-ganorkar-5709ba255)">     \<img src="[https://img.shields.io/badge/LinkedIn-Keyur_Ganorkar-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Keyur_Ganorkar-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:keyurganorkar\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>   \<a href="[https://github.com/Keyur-Ganorkar](https://github.com/Keyur-Ganorkar)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Keyur_Ganorkar-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/keyur-ganorkar-5709ba255)
+[![Email](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:keyurganorkar@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Keyur-Ganorkar)
 
-\<p align="center">   \<i>Learn continuously. Build practically. Improve consistently.\</i> \</p>
+---
+
+*Learn continuously. Build practically. Improve consistently.*
